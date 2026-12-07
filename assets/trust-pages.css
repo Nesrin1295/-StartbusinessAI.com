@@ -52,7 +52,7 @@
 .trust-note {
   background: #f8fbf8;
   border: 1px solid var(--faint);
-  border-left: 4px solid var(--gold);
+  border-inline-start: 4px solid var(--gold);
   border-radius: var(--radius);
   margin: 1.5rem 0;
   padding: 1rem 1.2rem;
