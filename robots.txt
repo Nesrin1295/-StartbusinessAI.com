@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
 Disallow: /files/
 Disallow: /startsmartai/
 Disallow: /source-*/
